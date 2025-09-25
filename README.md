@@ -100,7 +100,7 @@ python main.py --method=m-ELO --select_method=D-optim --data_path=data/chatbot.c
 
 ## Results
 The results is shown below:
-![]("fig/fig1.png")
+![fig1]("fig/fig1.png")
 
 Method| Chatbot | PPE | Real | Simu | ELO | m-ELO | Total |
 | ------ | ------- | ----- | ------ | ------- | ----- | ------ | ------- | 
@@ -108,7 +108,7 @@ Method| Chatbot | PPE | Real | Simu | ELO | m-ELO | Total |
 |Nearest|0.8825|0.7995|0.8422|0.8398|0.8412|0.8407|0.8410|
 |Ada-Pair|0.8835|0.8040|0.8452|0.8423|0.8379|0.8496|0.8437|
 |A-optim|0.8880|0.8033|0.8494|0.8418|0.8406|0.8506|0.8456|
-|D-optim|0.8941|0.8122|0.8596|0.8466|0.8486|0.8577|0.8531|
+|D-optim|**0.8941**|**0.8122**|**0.8596**|**0.8466**|**0.8486**|**0.8577**|**0.8531**|
 ## Contributing
 
 >📋  We use the MIT License.
