@@ -1,9 +1,4 @@
 # -*- coding: utf-8 -*-
-"""
-Created on Thu Sep 25 10:37:08 2025
-
-@author: ustc
-"""
 
 import pandas as pd
 import numpy as np
