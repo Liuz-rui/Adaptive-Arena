@@ -34,7 +34,7 @@ class m_ELO(nn.Module):
         
         for num in range(epoch):
             for data in train_loader:
-                self.optimizer.zero_grad()#每次记得将梯度清零，否则梯度会累计。
+                self.optimizer.zero_grad()
                 x, targets = data
 
                 x = x.to(self.device)
