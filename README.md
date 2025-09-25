@@ -100,7 +100,7 @@ python main.py --method=m-ELO --select_method=D-optim --data_path=data/chatbot.c
 
 ## Results
 The results is shown below:
-![fig1]("fig/fig1.png")
+![fig1](fig/fig1.png)
 
 Method| Chatbot | PPE | Real | Simu | ELO | m-ELO | Total |
 | ------ | ------- | ----- | ------ | ------- | ----- | ------ | ------- | 
