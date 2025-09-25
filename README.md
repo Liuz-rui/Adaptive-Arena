@@ -94,6 +94,8 @@ python main.py --method=m-ELO --select_method=D-optim --data_path=data/chatbot.c
 >
 >**select_method** controls the selection method for model pairs, including **Random**, **Nearest**,**Ada-Pair**, **A-optim**, **D-optim**
 >
+>**seed** controls the seed for the experiments, we set the seeds as [2023,2024,2025,2026,2027].
+>
 >**data_path** is the dataset used in the experiment, including **data/Chatbot.csv** and **data/PPE.csv**. 
 >
 >**is_simu** controls the sampling for model pair, **True** means we will simulate based on the real model abilities and False means conducting without-replacement random sampling on the real competition results in the dataset.
